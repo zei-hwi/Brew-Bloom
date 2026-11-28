@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brew & Bloom</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="assets/icon.jpg" type="image/x-icon">
+  </head>
+
+  <body>
+
+    <div class="heading">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="lucide lucide-coffee preview-icon"
+      >
+        <path d="M10 2v2" />
+        <path d="M14 2v2" />
+        <path
+          d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"
+        />
+        <path d="M6 2v2" />
+      </svg>
+      <div class="navbar">
+        <div class="h1">Brew & Bloom</div>
+      </div>
+      <div class="list">
+        <ul>    
+          <li><a href="#our-story">Our story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#visit">Visit</a></li>
+          <li><a href="#reservation" class="res">Reserve</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Our story -->
+
+    <section class="container" id="our-story">
+      <div class="pic">
+        <img src="assets/coffeestore.jpg" alt="Coffee Shop" class="coffee" />
+        <img src="assets/F.jpg" alt="Coffee Shop" class="f" />
+        <img src="assets/L.jpg" alt="Coffee Shop" class="l" />
+      </div>
+      <div class="hero">
+        <p class="eyebrow">Our Story</p>
+        <h1>More Than Just Coffee</h1>
+        <p>
+          BREW &amp; BLOOM was created from a simple love for coffee and the
+          little moments that make life special. We believe coffee is more than
+          just a drink; it's a reason to slow down, connect with others, and
+          appreciate the present moment.
+        </p>
+        <p>
+          Every cup is prepared with care, passion, and a commitment to
+          quality. Whether you're starting your morning, taking a break, or
+          spending time with someone special, we're here to make every moment a
+          little warmer.
+        </p>
+        <p>At BREW &amp; BLOOM, every cup tells a story.</p>
+        <a href="#" class="story-link">Learn More About Us</a>
+      </div>
+    </section>
+
+    <!-- Our menu -->
+
+    <section class="menu" id="menu">
+      <h1>Our Menu</h1>
+      <div class="category">
+        <ul>
+          <li><button type="button" class="category-filter active" data-category="all">All</button></li>
+          <li><button type="button" class="category-filter" data-category="coffee">Coffee</button></li>
+          <li><button type="button" class="category-filter" data-category="non-coffee">Non-Coffee</button></li>
+          <li><button type="button" class="category-filter" data-category="pastries">Pastries</button></li>
+          <li><button type="button" class="category-filter" data-category="best-sellers">Best Sellers</button></li>
+        </ul>
+      </div>
+
+      <div class="menu-container">
+        <!-- Coffee -->
+        <article class="product-card" data-categories="coffee best-sellers">
+          <img src="assets/iced-latte.jpg" alt="Spanish Latte" />
+          <div class="product-info">
+            <h2>Spanish Latte</h2>
+            <span>₱145</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="coffee best-sellers">
+          <img src="assets/caramel-macchiato.jpg" alt="Caramel Macchiato" />
+          <div class="product-info">
+            <h2>Caramel Macchiato</h2>
+            <span>₱135</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="coffee">
+          <img src="assets/vanilla-latte.jpg" alt="Vanilla Latte" />
+          <div class="product-info">
+            <h2>Vanilla Latte</h2>
+            <span>₱125</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="coffee">
+          <img src="assets/iced-mocha.jpg" alt="Iced Mocha" />
+          <div class="product-info">
+            <h2>Iced Mocha</h2>
+            <span>₱130</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="coffee">
+          <img src="assets/iced-americano.jpg" alt="Iced Americano" />
+          <div class="product-info">
+            <h2>Iced Americano</h2>
+            <span>₱100</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="coffee">
+          <img src="assets/cappuccino.jpg" alt="Cappuccino" />
+          <div class="product-info">
+            <h2>Cappuccino</h2>
+            <span>₱115</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="coffee">
+          <img src="assets/cold-brew.jpg" alt="Cold Brew" />
+          <div class="product-info">
+            <h2>Cold Brew</h2>
+            <span>₱120</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="coffee">
+          <img src="assets/cafe-latte.jpg" alt="Café Latte" />
+          <div class="product-info">
+            <h2>Café Latte</h2>
+            <span>₱110</span>
+          </div>
+        </article>
+
+        <!-- Non-Coffee -->
+        <article class="product-card" data-categories="non-coffee">
+          <img src="assets/matcha-latte.jpg" alt="Matcha Latte" />
+          <div class="product-info">
+            <h2>Matcha Latte</h2>
+            <span>₱125</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="non-coffee">
+          <img src="assets/strawberry-milk.jpg" alt="Strawberry Milk" />
+          <div class="product-info">
+            <h2>Strawberry Milk</h2>
+            <span>₱110</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="non-coffee">
+          <img src="assets/choco-latte.jpg" alt="Chocolate Milk" />
+          <div class="product-info">
+            <h2>Chocolate latte</h2>
+            <span>₱110</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="non-coffee">
+          <img src="assets/taro-milk.jpg" alt="Taro Milk" />
+          <div class="product-info">
+            <h2>Taro Milk</h2>
+            <span>₱115</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="non-coffee best-sellers">
+          <img src="assets/strawberry-matcha.jpg" alt="Strawberry Matcha" />
+          <div class="product-info">
+            <h2>Strawberry Matcha</h2>
+            <span>₱140</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="non-coffee">
+          <img src="assets/hot-chocolate.jpg" alt="Hot Chocolate" />
+          <div class="product-info">
+            <h2>Hot Chocolate</h2>
+            <span>₱105</span>
+          </div>
+        </article>
+
+        <!-- Pastries -->
+        <article class="product-card" data-categories="pastries best-sellers">
+          <img src="assets/croissant.jpg" alt="Butter Croissant" />
+          <div class="product-info">
+            <h2>Butter Croissant</h2>
+            <span>₱85</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="pastries">
+          <img src="assets/chocolate-muffin.jpg" alt="Chocolate Muffin" />
+          <div class="product-info">
+            <h2>Chocolate Muffin</h2>
+            <span>₱95</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="pastries">
+          <img src="assets/cinnamon-roll.jpg" alt="Cinnamon Roll" />
+          <div class="product-info">
+            <h2>Cinnamon Roll</h2>
+            <span>₱100</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="pastries">
+          <img src="assets/blueberry-cheesecake.jpg" alt="Blueberry Cheesecake" />
+          <div class="product-info">
+            <h2>Blueberry Cheesecake</h2>
+            <span>₱135</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="pastries">
+          <img src="assets/chocolate-brownies.jpg" alt="Chocolate Brownies" />
+          <div class="product-info">
+            <h2>Chocolate Brownies</h2>
+            <span>₱80</span>
+          </div>
+        </article>
+
+        <article class="product-card" data-categories="pastries">
+          <img src="assets/chocolate-chip-cookies.jpg" alt="Chocolate Chip Cookies" />
+          <div class="product-info">
+            <h2>Chocolate Chip Cookies</h2>
+            <span>₱65</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Visit Us -->
+
+    <section class="visit" id="visit">
+      <div class="visit-main">
+        <div class="visit-copy">
+          <h1>Visit Us.</h1>
+          <h2>Find your table<br />at Brew &amp; Bloom.</h2>
+          <p>Step in for coffee, pastries and a space that leaves an impression long after the last sip.</p>
+        </div>
+      </div>
+
+      <section class="reservation-contact" id="reservation" aria-labelledby="reservation-title">
+        <div class="reservation-copy">
+          <h2 id="reservation-title">Reservations, questions, or suggestions?</h2>
+          <p>We'd love to hear from you. Send us a message and we'll be happy to help.</p>
+        </div>
+
+        <form
+          id="form"
+          class="reservation-form"
+          action="https://api.web3forms.com/submit"
+          method="post"
+        >
+          <input type="hidden" name="access_key" value="dd2887aa-6f39-4913-bde6-1d563ce9d6ac" />
+          <div class="reservation-form-row">
+            <label>
+              <span class="visually-hidden">Name</span>
+              <input type="text" name="Name" placeholder="Name" autocomplete="name" required />
+            </label>
+            <label>
+              <span class="visually-hidden">Email</span>
+              <input type="email" name="Email" placeholder="Email" autocomplete="email" required />
+            </label>
+          </div>
+          <label>
+            <span class="visually-hidden">Message</span>
+            <textarea name="Message" placeholder="Tell us about your reservation or message" rows="5" required></textarea>
+          </label>
+          <button type="submit">Send message</button>
+        </form>
+
+        <dialog
+          class="success-dialog"
+          id="success-dialog"
+          aria-labelledby="success-dialog-title"
+          aria-describedby="success-dialog-message"
+        >
+          <div class="success-dialog-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="m5 12.5 4.5 4.5L19 7" />
+            </svg>
+          </div>
+          <h2 id="success-dialog-title">Message Sent!</h2>
+          <p id="success-dialog-message">
+            Thank you for reaching out to Brew &amp; Bloom. We've received your
+            message and will get back to you soon.
+          </p>
+          <button class="success-dialog-close" id="close-success-dialog" type="button">Okay</button>
+        </dialog>
+      </section>
+
+      <div class="visit-details">
+        <a class="visit-brand" href="#our-story" aria-label="Brew and Bloom home">BREW<br />&amp; BLOOM</a>
+
+        <div class="visit-detail">
+          <h3>Address</h3>
+          <p>18 Lily Street<br/>Quezon City, Philippines</p>
+        </div>
+
+        <div class="visit-detail">
+          <h3>Contact</h3>
+          <p>+63 12 345 6789<br />hello@brewandbloom.cafe</p>
+        </div>
+
+        <div class="visit-detail">
+          <h3>Opening Hours</h3>
+          <p>Mon - Fri: 7:00am - 12:am <br />Sat - Sun: 09:00am - 10:pm</p>
+        </div>
+
+        <div class="visit-detail social-detail">
+          <h3>Social Media</h3>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" class="social-dot"></circle>
+              </svg>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 3v12.2a4.2 4.2 0 1 1-3.5-4.14"></path>
+                <path d="M14 3c1 3 2.7 4.7 5 5"></path>
+              </svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 21v-8h3l.5-3H14V8.2c0-.9.3-1.2 1.5-1.2H18V4.2c-.5-.1-1.6-.2-2.5-.2-2.7 0-4.5 1.6-4.5 4.7V10H8v3h3v8"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const categoryFilters = document.querySelectorAll(".category-filter");
+      const productCards = document.querySelectorAll(".product-card");
+      const form = document.getElementById("form");
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const successDialog = document.getElementById("success-dialog");
+      const scrollRevealElements = document.querySelectorAll(
+        ".container, .menu > h1, .category, .product-card, .visit-copy, .reservation-copy, .reservation-form, .visit-detail"
+      );
+
+      document
+        .getElementById("close-success-dialog")
+        .addEventListener("click", () => successDialog.close());
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        const originalText = submitBtn.textContent;
+        submitBtn.textContent = "Sending...";
+        submitBtn.disabled = true;
+
+        try {
+          const response = await fetch(form.action, {
+            method: "POST",
+            body: new FormData(form),
+          });
+          const data = await response.json();
+
+          if (response.ok && data.success) {
+            form.reset();
+            successDialog.showModal();
+          } else {
+            alert("Error: " + (data.message || "Please try again."));
+          }
+        } catch (error) {
+          alert("Something went wrong. Please try again.");
+        } finally {
+          submitBtn.textContent = originalText;
+          submitBtn.disabled = false;
+        }
+      });
+
+      if ("IntersectionObserver" in window) {
+        const scrollRevealObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              entry.target.classList.toggle("is-visible", entry.isIntersecting);
+            });
+          },
+          { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+        );
+
+        scrollRevealElements.forEach((element) => {
+          element.classList.add("scroll-reveal");
+          scrollRevealObserver.observe(element);
+        });
+      } else {
+        scrollRevealElements.forEach((element) => {
+          element.classList.add("scroll-reveal", "is-visible");
+        });
+      }
+
+      categoryFilters.forEach((filter) => {
+        filter.addEventListener("click", () => {
+          const selectedCategory = filter.dataset.category;
+
+          categoryFilters.forEach((item) => item.classList.remove("active"));
+          filter.classList.add("active");
+
+          productCards.forEach((card) => {
+            card.hidden =
+              selectedCategory !== "all" &&
+              !card.dataset.categories.split(" ").includes(selectedCategory);
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
